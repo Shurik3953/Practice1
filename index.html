@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Практична робота №1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+        th {
+            background-color: #0078d7;
+            color: #fff;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>Практична робота №1</h1>
+    <h2>Тема: Основи HTML</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>День</th>
+                <th>Пара</th>
+                <th>Час</th>
+                <th>Предмет</th>
+                <th>Форма / Аудиторія</th>
+                <th>Викладач</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Понеділок -->
+            <tr>
+                <td rowspan="3">Понеділок</td>
+                <td>2</td>
+                <td>09:45–11:20</td>
+                <td>Вища математика (Ф ряди)</td>
+                <td>Лк т.15б.2 — Дистанц.</td>
+                <td>Білоусова Світлана Вікторівна</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>11:45–13:20</td>
+                <td>Інноваційне підприємництво та управління стартап проектами</td>
+                <td>Лк — Дистанц.</td>
+                <td>Бажан Тетяна Олександрівна</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>13:30–15:05</td>
+                <td>WEB-технології та WEB-дизайн</td>
+                <td>Лк — Дистанц.</td>
+                <td>Дзюба Вадим Віталійович</td>
+            </tr>
+
+            <!-- Вівторок -->
+            <tr>
+                <td rowspan="3">Вівторок</td>
+                <td>2</td>
+                <td>09:45–11:20</td>
+                <td>Вища математика</td>
+                <td>Пз — 521</td>
+                <td>Вершианов Армен Варшамович</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>11:45–13:20</td>
+                <td>Іноземна мова</td>
+                <td>Пз — 0-14</td>
+                <td>Глуховська Наталія Анатоліївна</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>13:30–15:05</td>
+                <td>Інноваційне підприємництво та управління стартап проектами</td>
+                <td>Пз — 219</td>
+                <td>Бажан Тетяна Олександрівна</td>
+            </tr>
+
+            <!-- Середа -->
+            <tr>
+                <td rowspan="2">Середа</td>
+                <td>2</td>
+                <td>09:45–11:20</td>
+                <td>WEB-технології та WEB-дизайн</td>
+                <td>Лб — 512</td>
+                <td>Дзюба Вадим Віталійович</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>11:45–13:20</td>
+                <td>Аналіз вимог до програмного забезпечення</td>
+                <td>Пз — 215</td>
+                <td>Світюк Віталій Володимирович</td>
+            </tr>
+
+            <!-- Четвер -->
+            <tr>
+                <td rowspan="3">Четвер</td>
+                <td>3</td>
+                <td>11:45–13:20</td>
+                <td>Іноземна мова</td>
+                <td>Пз — 0-14</td>
+                <td>Глуховська Наталія Анатоліївна</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>13:30–15:05</td>
+                <td>Об’єктно-орієнтоване програмування C#</td>
+                <td>Пз — 207</td>
+                <td>Чернявський Ждан Анатолійович</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>15:15–16:50</td>
+                <td>Філософія</td>
+                <td>Сем — 329</td>
+                <td>Кошетар Уляна Петрівна</td>
+            </tr>
+
+            <!-- П’ятниця -->
+            <tr>
+                <td>П’ятниця</td>
+                <td colspan="5">Пар немає</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <footer>
+        Руденко О.О., група ТЦР-22, 2025 рік
+    </footer>
+</body>
+</html>
